@@ -1,0 +1,54 @@
+name: terzy
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  get: ^4.7.3
+  sqflite: ^2.4.2+1
+  path_provider: ^2.1.5
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  google_fonts: ^8.0.2
+  shared_preferences: ^2.5.5
+  uuid: ^4.5.3
+  flutter_svg: ^2.2.4
+  fl_chart: ^1.2.0
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  flutter_contacts: ^1.1.9+2
+  permission_handler: ^11.3.1
+  image_picker: ^1.1.2
+  share_plus: ^10.1.4
+  file_picker: ^8.1.7
+  http: ^1.2.2
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  google_generative_ai: ^0.4.7
+
+  path: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/app_icon.png
+    - assets/fonts/arial.ttf
+    - assets/fonts/arialbd.ttf
